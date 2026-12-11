@@ -1,0 +1,351 @@
+%!PS-Adobe-2.0
+%%Title: c1.ps: Delta Theta vs Time for all driving forces
+%%Creator: ROOT Version 6.40.02
+%%CreationDate: Wed Oct 28 00:06:49 2026
+%%Orientation: Portrait
+%%DocumentNeededResources: ProcSet (FontSetInit)
+%%EndComments
+%%BeginProlog
+/s {stroke} def /l {lineto} def /m {moveto} def /t {translate} def
+/r {rotate} def /rl {roll}  def /R {repeat} def
+/d {rlineto} def /rm {rmoveto} def /gr {grestore} def /f {eofill} def
+/c {setrgbcolor} def /black {0 setgray} def /sd {setdash} def
+/cl {closepath} def /sf {scalefont setfont} def /lw {setlinewidth} def
+/box {m dup 0 exch d exch 0 d 0 exch neg d cl} def
+/NC{systemdict begin initclip end}def/C{NC box clip newpath}def
+/bl {box s} def /bf {gsave box gsave f grestore 1 lw [] 0 sd s grestore} def /Y { 0 exch d} def /X { 0 d} def 
+/K {{pop pop 0 moveto} exch kshow} bind def
+/ita {/ang 15 def gsave [1 0 ang dup sin exch cos div 1 0 0] concat} def 
+/mp {newpath /y exch def /x exch def} def
+/side {[w .77 mul w .23 mul] .385 w mul sd w 0 l currentpoint t -144 r} def
+/mr {mp x y w2 0 360 arc} def /m24 {mr s} def /m20 {mr f} def
+/mb {mp x y w2 add m w2 neg 0 d 0 w neg d w 0 d 0 w d cl} def
+/mt {mp x y w2 add m w2 neg w neg d w 0 d cl} def
+/w4 {w 4 div} def
+/w6 {w 6 div} def
+/w8 {w 8 div} def
+/m21 {mb f} def /m25 {mb s} def /m22 {mt f} def /m26{mt s} def
+/m23 {mp x y w2 sub m w2 w d w neg 0 d cl f} def
+/m27 {mp x y w2 add m w3 neg w2 neg d w3 w2 neg d w3 w2 d cl s} def
+/m28 {mp x w2 sub y w2 sub w3 add m w3 0 d  0 w3 neg d w3 0 d 0 w3 d w3 0 d  0 w3 d w3 neg 0 d 0 w3 d w3 neg 0 d 0 w3 neg d w3 neg 0 d cl s } def
+/m29 {mp gsave x w2 sub y w2 add w3 sub m currentpoint t 4 {side} repeat cl fill gr} def
+/m30 {mp gsave x w2 sub y w2 add w3 sub m currentpoint t 4 {side} repeat cl s gr} def
+/m31 {mp x y w2 sub m 0 w d x w2 sub y m w 0 d x w2 .707 mul sub y w2 .707 mul add m w 1.44 div w 1.44 div neg d x w2 .707 mul sub y w2 .707 mul sub m w 1.44 div w 1.44 div d s} def
+/m32 {mp x y w2 sub m w2 w d w neg 0 d cl s} def
+/m33 {mp x y w2 add m w3 neg w2 neg d w3 w2 neg d w3 w2 d cl f} def
+/m34 {mp x w2 sub y w2 sub w3 add m w3 0 d  0 w3 neg d w3 0 d 0 w3 d w3 0 d  0 w3 d w3 neg 0 d 0 w3 d w3 neg 0 d 0 w3 neg d w3 neg 0 d cl f } def
+/m35 {mp x y w2 add m w2 neg w2 neg d w2 w2 neg d w2 w2 d w2 neg w2 d x y w2 sub m 0 w d x w2 sub y m w 0 d s} def
+/m36 {mb x w2 sub y w2 add m w w neg d x w2 sub y w2 sub m w w d s} def
+/m37 {mp x y m w4 neg w2 d w4 neg w2 neg d w2 0 d  w4 neg w2 neg d w2 0 d w4 neg w2 d w2 0 d w4 neg w2 d w4 neg w2 neg d cl s} def
+/m38 {mp x w4 sub y w2 add m w4 neg w4 neg d 0 w2 neg d w4 w4 neg d w2 0 d w4 w4 d 0 w2 d w4 neg w4 d w2 neg 0 d x y w2 sub m 0 w d x w2 sub y m w 0 d cl s} def
+/m39 {mp x y m w4 neg w2 d w4 neg w2 neg d w2 0 d  w4 neg w2 neg d w2 0 d w4 neg w2 d w2 0 d w4 neg w2 d w4 neg w2 neg d cl f} def
+/m40 {mp x y m w4 w2 d w4 w4 neg d w2 neg w4 neg d w2 w4 neg d w4 neg w4 neg d w4 neg w2 d w4 neg w2 neg d w4 neg w4 d w2 w4 d w2 neg w4 d w4 w4 d w4 w2 neg d cl s} def
+/m41 {mp x y m w4 w2 d w4 w4 neg d w2 neg w4 neg d w2 w4 neg d w4 neg w4 neg d w4 neg w2 d w4 neg w2 neg d w4 neg w4 d w2 w4 d w2 neg w4 d w4 w4 d w4 w2 neg d cl f} def
+/m42 {mp x y w2 add m w8 neg w2 -3 4 div mul d w2 -3 4 div mul w8 neg d w2 3 4 div mul w8 neg d w8 w2 -3 4 div mul d w8 w2 3 4 div mul d w2 3 4 div mul w8 d w2 -3 4 div mul w8 d w8 neg w2 3 4 div mul d cl s} def
+/m43 {mp x y w2 add m w8 neg w2 -3 4 div mul d w2 -3 4 div mul w8 neg d w2 3 4 div mul w8 neg d w8 w2 -3 4 div mul d w8 w2 3 4 div mul d w2 3 4 div mul w8 d w2 -3 4 div mul w8 d w8 neg w2 3 4 div mul d cl f} def
+/m44 {mp x y m w6 neg w2 d w2 2 3 div mul 0 d w6 neg w2 neg d w2 w6 d 0 w2 -2 3 div mul d w2 neg w6 d w6 w2 neg d w2 -2 3 div mul 0 d w6 w2 d w2 neg w6 neg d 0 w2 2 3 div mul d w2 w6 neg d cl s} def
+/m45 {mp x y m w6 neg w2 d w2 2 3 div mul 0 d w6 neg w2 neg d w2 w6 d 0 w2 -2 3 div mul d w2 neg w6 d w6 w2 neg d w2 -2 3 div mul 0 d w6 w2 d w2 neg w6 neg d 0 w2 2 3 div mul d w2 w6 neg d cl f} def
+/m46 {mp x y w4 add m w4 neg w4 d w4 neg w4 neg d  w4 w4 neg d w4 neg w4 neg d w4 w4 neg d w4 w4 d w4 w4 neg d w4 w4 d w4 neg w4 d w4 w4 d w4 neg w4 d w4 neg w4 neg d cl s} def
+/m47 {mp x y w4 add m w4 neg w4 d w4 neg w4 neg d w4 w4 neg d w4 neg w4 neg d  w4 w4 neg d w4 w4 d w4 w4 neg d w4 w4 d w4 neg w4 d w4 w4 d w4 neg w4 d w4 neg w4 neg d cl f} def
+/m48 {mp x y w4 add m w4 neg w4 d w4 neg w4 neg d w4 w4 neg d  w4 neg w4 neg d w4 w4 neg d w4 w4 d w4 w4 neg d w4 w4 d w4 neg w4 d w4 w4 d w4 neg w4 d w4 neg w4 neg d  w4 w4 neg d w4 neg w4 neg d w4 neg w4 d w4 w4 d cl f} def
+/m49 {mp x w2 sub w3 add y w2 sub w3 add m  0 w3 neg d w3 0 d 0 w3 d w3 0 d 0 w3 d w3 neg 0 d 0 w3 d w3 neg 0 d 0 w3 neg d w3 neg 0 d 0 w3 neg d w3 0 d 0 w3 d w3 0 d 0 w3 neg d w3 neg 0 d cl f } def
+/m2 {mp x y w2 sub m 0 w d x w2 sub y m w 0 d s} def
+/m5 {mp x w2 .707 mul sub y w2 .707 mul sub m w 1.44 div w 1.44 div d x w2 .707 mul sub y w2 .707 mul add m w 1.44 div w 1.44 div neg d s} def
+%%IncludeResource: ProcSet (FontSetInit)
+%%IncludeResource: font Times-Roman
+%%IncludeResource: font Times-Italic
+%%IncludeResource: font Times-Bold
+%%IncludeResource: font Times-BoldItalic
+%%IncludeResource: font Helvetica
+%%IncludeResource: font Helvetica-Oblique
+%%IncludeResource: font Helvetica-Bold
+%%IncludeResource: font Helvetica-BoldOblique
+%%IncludeResource: font Courier
+%%IncludeResource: font Courier-Oblique
+%%IncludeResource: font Courier-Bold
+%%IncludeResource: font Courier-BoldOblique
+%%IncludeResource: font Symbol
+%%IncludeResource: font ZapfDingbats
+/reEncode {exch findfont dup length dict begin {1 index /FID eq  {pop pop} {def} ifelse } forall /Encoding exch def currentdict end dup /FontName get exch definefont pop } def [/Times-Bold /Times-Italic /Times-BoldItalic /Helvetica /Helvetica-Oblique
+ /Helvetica-Bold /Helvetica-BoldOblique /Courier /Courier-Oblique /Courier-Bold /Courier-BoldOblique /Times-Roman /AvantGarde-Book /AvantGarde-BookOblique /AvantGarde-Demi /AvantGarde-DemiOblique /Bookman-Demi /Bookman-DemiItalic /Bookman-Light
+ /Bookman-LightItalic /Helvetica-Narrow /Helvetica-Narrow-Bold /Helvetica-Narrow-BoldOblique /Helvetica-Narrow-Oblique /NewCenturySchlbk-Roman /NewCenturySchlbk-Bold /NewCenturySchlbk-BoldItalic /NewCenturySchlbk-Italic /Palatino-Bold
+ /Palatino-BoldItalic /Palatino-Italic /Palatino-Roman ] {ISOLatin1Encoding reEncode } forall/Zone {/iy exch def /ix exch def  ix 1 sub  2224 mul  1 iy sub  3144 mul t} def
+%%EndProlog
+%%BeginSetup
+%%EndSetup
+newpath  gsave  20 28 t .25 .25 scale  gsave 
+%%Page: 1 1
+ gsave  gsave 
+ 1 1 Zone
+ gsave  0 0 t 1 1 1 c 2017 2948 0 0 bf 1977 924 20 1995 bf 1581 739 218 2087 bf black 1581 739 218 2087 bl 3 lw 218 2087 m 1581 X s 218 2109 m -22 Y s 290 2098 m -11 Y s 362 2098 m -11 Y s 434 2098 m -11 Y s 506 2109 m -22 Y s 577 2098 m -11 Y s 649
+ 2098 m -11 Y s 721 2098 m -11 Y s 793 2109 m -22 Y s 865 2098 m -11 Y s 937 2098 m -11 Y s 1009 2098 m -11 Y s 1081 2109 m -22 Y s 1153 2098 m -11 Y s 1225 2098 m -11 Y s 1297 2098 m -11 Y s 1369 2109 m -22 Y s 1440 2098 m -11 Y s 1512 2098 m -11 Y
+ s 1584 2098 m -11 Y s 1656 2109 m -22 Y s 1728 2098 m -11 Y s
+ gsave  1977 924 20 1995 C 209.411 2056.72 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (0) show NC gr 
+ gsave  1977 924 20 1995 C 488.647 2056.72 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (20) show NC gr 
+ gsave  1977 924 20 1995 C 776.316 2056.72 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (40) show NC gr 
+ gsave  1977 924 20 1995 C 1063.98 2056.72 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (60) show NC gr 
+ gsave  1977 924 20 1995 C 1351.65 2056.72 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (80) show NC gr 
+ gsave  1977 924 20 1995 C 1630.89 2056.72 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (100) show NC gr 
+ gsave  1977 924 20 1995 C 1731.77 2021.99 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (Time) show NC gr  218 2087 m 739 Y s 242 2089 m -24 X s 242 2096 m -24 X s 242 2101 m -24 X s 242 2105 m -24 X s 242 2109 m -24 X s 242 2112 m -24 X s 242 2115 m
+ -24 X s 265 2117 m -47 X s 242 2134 m -24 X s 242 2143 m -24 X s 242 2150 m -24 X s 242 2155 m -24 X s 242 2159 m -24 X s 242 2163 m -24 X s 242 2166 m -24 X s 242 2169 m -24 X s 265 2172 m -47 X s 242 2188 m -24 X s 242 2197 m -24 X s 242 2204 m
+ -24 X s 242 2210 m -24 X s 242 2214 m -24 X s 242 2217 m -24 X s 242 2221 m -24 X s 242 2223 m -24 X s 265 2226 m -47 X s 242 2242 m -24 X s 242 2252 m -24 X s 242 2259 m -24 X s 242 2264 m -24 X s 242 2268 m -24 X s 242 2272 m -24 X s 242 2275 m
+ -24 X s 242 2278 m -24 X s 265 2280 m -47 X s 242 2297 m -24 X s 242 2306 m -24 X s 242 2313 m -24 X s 242 2318 m -24 X s 242 2323 m -24 X s 242 2326 m -24 X s 242 2329 m -24 X s 242 2332 m -24 X s 265 2335 m -47 X s 242 2351 m -24 X s 242 2361 m
+ -24 X s 242 2367 m -24 X s 242 2373 m -24 X s 242 2377 m -24 X s 242 2381 m -24 X s 242 2384 m -24 X s 242 2387 m -24 X s 265 2389 m -47 X s 242 2405 m -24 X s 242 2415 m -24 X s 242 2422 m -24 X s 242 2427 m -24 X s 242 2431 m -24 X s 242 2435 m
+ -24 X s 242 2438 m -24 X s 242 2441 m -24 X s 265 2443 m -47 X s 242 2460 m -24 X s 242 2469 m -24 X s 242 2476 m -24 X s 242 2481 m -24 X s 242 2486 m -24 X s 242 2489 m -24 X s 242 2492 m -24 X s 242 2495 m -24 X s 265 2498 m -47 X s 242 2514 m
+ -24 X s 242 2524 m -24 X s 242 2530 m -24 X s 242 2536 m -24 X s 242 2540 m -24 X s 242 2544 m -24 X s 242 2547 m -24 X s 242 2550 m -24 X s 265 2552 m -47 X s 242 2568 m -24 X s 242 2578 m -24 X s 242 2585 m -24 X s 242 2590 m -24 X s 242 2594 m
+ -24 X s 242 2598 m -24 X s 242 2601 m -24 X s 242 2604 m -24 X s 265 2606 m -47 X s 242 2623 m -24 X s 242 2632 m -24 X s 242 2639 m -24 X s 242 2644 m -24 X s 242 2649 m -24 X s 242 2652 m -24 X s 242 2656 m -24 X s 242 2658 m -24 X s 265 2661 m
+ -47 X s 242 2677 m -24 X s 242 2687 m -24 X s 242 2694 m -24 X s 242 2699 m -24 X s 242 2703 m -24 X s 242 2707 m -24 X s 242 2710 m -24 X s 242 2713 m -24 X s 265 2715 m -47 X s 242 2732 m -24 X s 242 2741 m -24 X s 242 2748 m -24 X s 242 2753 m
+ -24 X s 242 2758 m -24 X s 242 2761 m -24 X s 242 2764 m -24 X s 242 2767 m -24 X s 265 2770 m -47 X s 242 2786 m -24 X s 242 2796 m -24 X s 242 2802 m -24 X s 242 2808 m -24 X s 242 2812 m -24 X s 242 2816 m -24 X s 242 2819 m -24 X s 242 2821 m
+ -24 X s 265 2824 m -47 X s
+ gsave  1977 924 20 1995 C 178.814 2117.52 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (16) show NC gr 
+ gsave  1977 924 20 1995 C 168.038 2117.52 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 134.307 2099.98 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 178.814 2171.89 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (15) show NC gr 
+ gsave  1977 924 20 1995 C 168.038 2171.89 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 134.307 2154.35 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 178.814 2222.88 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (14) show NC gr 
+ gsave  1977 924 20 1995 C 168.038 2222.88 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 134.307 2208.71 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 178.814 2280.62 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (13) show NC gr 
+ gsave  1977 924 20 1995 C 168.038 2280.62 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 134.307 2263.08 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 178.814 2331.61 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (12) show NC gr 
+ gsave  1977 924 20 1995 C 168.038 2331.61 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 134.307 2317.44 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 182.187 2385.98 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (11) show NC gr 
+ gsave  1977 924 20 1995 C 171.411 2385.98 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 137.68 2371.81 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 178.814 2443.71 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 168.038 2443.71 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 134.307 2426.17 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 188.933 2498.08 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (9) show NC gr 
+ gsave  1977 924 20 1995 C 178.157 2498.08 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 144.426 2480.54 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 188.933 2552.44 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (8) show NC gr 
+ gsave  1977 924 20 1995 C 178.157 2552.44 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 144.426 2534.9 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 188.933 2603.43 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (7) show NC gr 
+ gsave  1977 924 20 1995 C 178.157 2603.43 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 144.426 2589.27 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 188.933 2661.17 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (6) show NC gr 
+ gsave  1977 924 20 1995 C 178.157 2661.17 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 144.426 2643.63 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 188.933 2715.54 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (5) show NC gr 
+ gsave  1977 924 20 1995 C 178.157 2715.54 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 144.426 2698 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 188.933 2766.53 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (4) show NC gr 
+ gsave  1977 924 20 1995 C 178.157 2766.53 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 144.426 2752.36 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 188.933 2824.27 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (3) show NC gr 
+ gsave  1977 924 20 1995 C 178.157 2824.27 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1995 C 144.426 2806.73 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1995 C 94.6898 2667.65 t 90 r /Helvetica findfont 30.3411 sf 0 0 m (Delta Theta) show NC gr 
+ gsave  1977 924 20 1995 C 828.08 2871.67 t 0 r /Helvetica findfont 40.4547 sf 0 0 m (Delta Theta vs Time) show NC gr  218 2824 m 2 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -2 d
+ 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d -3 Y 1 -4 d 1 -4 d 1 -6 d -6 Y 1 -9 d 1 -14 d -36 Y 1 22 d 1 20 d 1 11 d 7 Y 1 5 d 1 4 d 4 Y 1 2 d 1 3 d 1 2 d 2 Y 1 1 d 1 2 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 X 1 Y 3 X 1 1 d 1 -1 d 3 X 1 -1 d 1 X -1 Y 1 X 1 -1
+ d 1 X -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d -3 Y 1 -3 d 1 -4 d 1 -5 d -5 Y 1 -7 d 1 -11 d -18 Y 1 -48 d 1 53 d 1 15 d 9 Y 1 6 d 1 4 d 1 4 d 3 Y 1 3 d 1 2 d 2 Y 1 2 d 1 2 d 1 1 d
+ 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 1 d 1 X 1 1 d 5 X 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d -2 Y 1 -4 d 1 -3 d 1 -4 d -5 Y 1 -7 d 1 -8 d 1 -13 d -30 Y 1 9
+ d 1 23 d 11 Y 1 7 d 1 6 d 1 4 d 4 Y 1 2 d 1 3 d 2 Y 1 2 d 1 2 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 X 1 Y 2 X 1 Y 6 X -1 Y 2 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -2 d
+ 1 -3 d 1 -2 d -3 Y 1 -4 d 1 -3 d -5 Y 1 -6 d 1 -7 d 1 -10 d -18 Y 1 -56 d 1 60 d 15 Y 1 9 d 1 6 d 1 5 d 4 Y 1 3 d 1 2 d 3 Y 1 2 d 1 1 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d 1 1 d 1 1 d 1 1 d 2 X 1 1 d 3 X 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X -1 Y 1
+ -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -2 d -1 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -3 d 1 -4 d -4 Y 1 -5 d 1 -6 d 1 -9 d -12 Y 1 -29 d 1 7 d 23 Y 1 11 d 1 8 d 1 5 d 4 Y 1 4 d 1 3 d 2 Y 1 2 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d 1 Y 1 X 1
+ 1 d 1 Y 2 X 1 1 d 6 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -2 d 1 -2 d -3 Y 1 -3 d 1 -3 d -4 Y 1 -5 d 1 -5 d 1 -7 d -10 Y 1 -18 d 1 -59 d 62 Y 1 15 d 1 9 d 1 6 d 5
+ Y 1 4 d 1 3 d 3 Y 1 2 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 Y 1 1 d 2 X 1 Y 6 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 X 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d 1 -2 d -3 Y 1 -3 d 1 -3 d -3 Y
+ 1 -4 d 1 -5 d 1 -7 d -8 Y 1 -13 d 1 -29 d 7 Y 1 23 d 1 12 d 1 7 d 6 Y 1 4 d 1 3 d 1 3 d 3 Y 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 X 1 1 d 1 X 1 1 d 3 X 1 -1 d 2 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d
+ 1 -2 d -1 Y 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d 1 -2 d -3 Y 1 -2 d 1 -3 d -4 Y 1 -3 d 1 -5 d 1 -6 d -7 Y 1 -10 d 1 -17 d 1 -63 d 65 Y 1 16 d 1 8 d 7 Y 1 5 d 1 3 d 1 4 d 2 Y 1 3 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 X 1 Y 3 X 1 1
+ d 1 -1 d 3 X -1 Y 2 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -1 d 1 -3 d -2 Y 1 -2 d 1 -3 d 1 -3 d -4 Y 1 -4 d 1 -5 d -6 Y 1 -9 d 1 -12 d 1 -29 d 6 Y 1 24 d 1 11 d 8 Y 1 5 d 1 4 d 1 4 d 3 Y 1
+ 2 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 X 1 Y 1 1 d 1 X 1 1 d 1 1 d 7 X -1 Y 2 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -3 d -3 Y 1 -4 d 1 -5 d -5 Y 1 -7 d
+ 1 -10 d 1 -18 d -65 Y 1 68 d 1 15 d 9 Y 1 6 d 1 5 d 1 4 d 3 Y 1 3 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 Y 2 X 1 1 d 4 X 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 X 1 -1 d 1 -2 d -1 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1
+ -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -3 d -3 Y 1 -3 d 1 -4 d -5 Y 1 -7 d 1 -8 d 1 -13 d -28 Y 1 5 d 1 24 d 12 Y 1 7 d 1 5 d 1 5 d 3 Y 1 3 d 1 3 d 1 2 d 2 Y 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 1 d 2 X 1 1 d 2 X 1 -1 d 2 X 1 -1 d 1 X 1 -1 d
+ 1 X -1 Y 1 -1 d 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d 1 -1 d -2 Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -4 d 1 -4 d -4 Y 1 -6 d 1 -7 d 1 -10 d -17 Y 1 -69 d 1 71 d 1 15 d 9 Y 1 7 d 1 4 d 4 Y 1 3 d 1 3 d 1 2 d 2 Y 1 2 d 1 2 d 1 Y
+ 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 Y 1 X 1 1 d 7 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -1 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -2 d 1 -2 d -3 Y 1 -3 d 1 -4 d -4 Y 1 -5 d 1 -6 d 1 -9 d -12 Y 1 -28 d 1 4 d
+ 1 24 d 12 Y 1 7 d 1 6 d 4 Y 1 4 d 1 3 d 1 2 d 2 Y 1 2 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 2 X 1 Y 6 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -2 d 1
+ -2 d -3 Y 1 -3 d 1 -3 d 1 -4 d -5 Y 1 -5 d 1 -7 d -10 Y 1 -17 d 1 -73 d 1 74 d 16 Y 1 9 d 1 6 d 5 Y 1 4 d 1 3 d 1 3 d 2 Y 1 2 d 1 2 d 1 Y 1 1 d 1 2 d 1 1 d 1 Y 1 X 1 1 d 1 1 d 1 1 d 1 X 1 1 d 4 X 1 -1 d 2 X -1 Y 2 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -1
+ d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d -3 Y 1 -3 d 1 -3 d 1 -3 d -4 Y 1 -5 d 1 -7 d -8 Y 1 -13 d 1 -27 d 1 3 d 25 Y 1 11 d 1 8 d 5 Y 1 5 d 1 3 d 1 3 d 2 Y 1 3 d 1 1 d 2 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 X
+ 1 Y 1 X 1 1 d 2 X 1 1 d 2 X -1 Y 3 X -1 Y 1 X 1 -1 d 1 -1 d 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -2 d -1 Y 1 -2 d 1 -3 d -2 Y 1 -3 d 1 -2 d 1 -4 d -4 Y 1 -4 d 1 -6 d -7 Y 1 -10 d 1 -17 d 1 -78 d 79 Y 1 16 d 1 9 d
+ 6 Y 1 5 d 1 4 d 1 3 d 3 Y 1 2 d 1 2 d 1 2 d 2 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 Y 8 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -3 d
+ -4 Y 1 -4 d 1 -5 d -6 Y 1 -8 d 1 -13 d 1 -27 d 2 Y 1 25 d 1 12 d 1 7 d 6 Y 1 4 d 1 3 d 3 Y 1 3 d 1 2 d 1 2 d 2 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 X 1 1 d 5 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1
+ -1 d -1 Y 1 -2 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -3 d -3 Y 1 -4 d 1 -5 d 1 -5 d -7 Y 1 -10 d 1 -17 d -84 Y 1 85 d 1 15 d 1 9 d 7 Y 1 5 d 1 4 d 3 Y 1 2 d 1 3 d 1 2 d 1 Y 1 2 d 1 1 d 2 Y 1 1 d 1 X 1 1 d 1 Y 1 1 d 1 X 1 Y 3 X 1 Y
+ 3 X 1 -1 d 2 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -2 d -2 Y 1 -3 d 1 -3 d -3 Y 1 -3 d 1 -5 d 1 -5 d -6 Y 1 -8 d 1 -12 d -27 Y 1 2 d 1 24 d 1 12 d 8 Y 1 5 d 1 4 d 4 Y 1 3
+ d 1 2 d 1 2 d 2 Y 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 1 d 7 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d 1 -1 d -3 Y 1 -2 d 1 -3 d -2 Y 1 -4 d 1 -4 d 1 -4 d -6 Y 1 -7 d
+ 1 -10 d -17 Y 1 -91 d 1 92 d 1 16 d 9 Y 1 6 d 1 5 d 4 Y 1 3 d 1 3 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 1 d 1 X 1 1 d 5 X 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -1 d 1
+ -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d -2 Y 1 -3 d 1 -4 d 1 -4 d -5 Y 1 -6 d 1 -8 d -13 Y 1 -27 d 1 2 d 1 25 d 11 Y 1 8 d 1 5 d 5 Y 1 3 d 1 3 d 1 3 d 2 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 1 d 1 Y 2 X 1 Y 5 X 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 X -1
+ Y 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -2 d -3 Y 1 -3 d 1 -3 d 1 -4 d -5 Y 1 -5 d 1 -7 d -10 Y 1 -17 d 1 -104 d 1 104 d 16 Y 1 9 d 1 7 d 1 4 d 4 Y 1 4 d 1 2 d 3 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d
+ 1 1 d 1 Y 1 1 d 1 1 d 1 X 1 Y 1 X 1 1 d 2 X 1 1 d 2 X 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -3 d -2 Y 1 -3 d 1 -3 d 1 -3 d -5 Y 1 -5 d 1 -6 d 1 -8 d -12 Y
+ 1 -27 d 1 1 d 25 Y 1 12 d 1 7 d 1 6 d 4 Y 1 4 d 1 3 d 2 Y 1 2 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 Y 1 1 d 1 X 1 1 d 1 1 d 1 X 1 Y 7 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -2
+ d 1 -2 d 1 -2 d -3 Y 1 -3 d 1 -3 d -4 Y 1 -4 d 1 -6 d 1 -7 d -10 Y 1 -16 d 1 -128 d 127 Y 1 16 d 1 10 d 1 6 d 5 Y 1 4 d 1 3 d 3 Y 1 2 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 Y 1 1 d 1 1 d 1 X 1 Y 1 X 1 1 d 1 X 1 Y 6 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d
+ -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d 1 -2 d -3 Y 1 -2 d 1 -3 d -4 Y 1 -4 d 1 -5 d 1 -6 d -8 Y 1 -13 d 1 -26 d 1 25 d 1 12 d 1 8 d 5 Y 1 5 d 1 3 d 3 Y 1 3 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d
+ 1 1 d 1 1 d 1 X 1 1 d 1 X 1 1 d 3 X 1 -1 d 2 X 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d 1 -2 d -3 Y 1 -2 d 1 -3 d -3 Y 1 -4 d 1 -5 d 1 -5 d -7 Y 1 -10 d 1 -17 d -134 Y 1 134 d
+ 1 16 d 1 9 d 6 Y 1 5 d 1 4 d 1 3 d 3 Y 1 2 d 1 2 d 2 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 X 1 Y 3 X 1 1 d 1 -1 d 2 X 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -1 d 1 -2
+ d -3 Y 1 -2 d 1 -3 d -3 Y 1 -4 d 1 -4 d 1 -5 d -6 Y 1 -8 d 1 -12 d 1 -26 d -1 Y 1 26 d 1 11 d 8 Y 1 6 d 1 4 d 1 4 d 3 Y 1 2 d 1 2 d 2 Y 1 2 d 1 1 d 1 1 d 2 Y 1 1 d 1 X 1 Y 1 1 d 1 X 1 1 d 1 1 d 7 X -1 Y 2 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y
+ 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d -3 Y 1 -3 d 1 -4 d 1 -4 d -6 Y 1 -7 d 1 -9 d 1 -17 d -106 Y 1 105 d 1 16 d 9 Y 1 7 d 1 5 d 1 4 d 3 Y 1 3 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 1
+ X 1 Y 2 X 1 1 d 4 X 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d -1 Y 1 X 1 -1 d 1 -2 d -1 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -4 d 1 -4 d -5 Y 1 -6 d 1 -8 d 1 -13 d -25 Y 1 -2 d 1 26 d 12 Y 1 7 d 1 6 d 1
+ 4 d 4 Y 1 3 d 1 2 d 3 Y 1 1 d 1 2 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 1 d 2 X 1 1 d 2 X 1 -1 d 2 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1
+ -3 d 1 -4 d -5 Y 1 -5 d 1 -7 d 1 -10 d -16 Y 1 -94 d 1 92 d 16 Y 1 10 d 1 6 d 1 5 d 4 Y 1 3 d 1 3 d 2 Y 1 2 d 1 2 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 Y 1 X 1 1 d 7 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1
+ d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d -1 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -3 d 1 -4 d -4 Y 1 -5 d 1 -6 d 1 -8 d -12 Y 1 -26 d 1 -2 d 26 Y 1 12 d 1 8 d 1 5 d 5 Y 1 3 d 1 3 d 1 3 d 2 Y 1 2 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 2 X 1 Y 2 X s
+ gsave  1977 924 20 1995 C 828.08 2871.67 t 0 r /Helvetica findfont 40.4547 sf 0 0 m (Delta Theta vs Time) show NC gr  1 1 1 c 1977 924 20 1012 bf 1581 739 218 1105 bf black 1581 739 218 1105 bl 218 1105 m 1581 X s 218 1127 m -22 Y s 290 1116 m -11 Y
+ s 362 1116 m -11 Y s 434 1116 m -11 Y s 506 1127 m -22 Y s 577 1116 m -11 Y s 649 1116 m -11 Y s 721 1116 m -11 Y s 793 1127 m -22 Y s 865 1116 m -11 Y s 937 1116 m -11 Y s 1009 1116 m -11 Y s 1081 1127 m -22 Y s 1153 1116 m -11 Y s 1225 1116 m -11
+ Y s 1297 1116 m -11 Y s 1369 1127 m -22 Y s 1440 1116 m -11 Y s 1512 1116 m -11 Y s 1584 1116 m -11 Y s 1656 1127 m -22 Y s 1728 1116 m -11 Y s
+ gsave  1977 924 20 1012 C 209.411 1074.05 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (0) show NC gr 
+ gsave  1977 924 20 1012 C 488.647 1074.05 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (20) show NC gr 
+ gsave  1977 924 20 1012 C 776.316 1074.05 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (40) show NC gr 
+ gsave  1977 924 20 1012 C 1063.98 1074.05 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (60) show NC gr 
+ gsave  1977 924 20 1012 C 1351.65 1074.05 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (80) show NC gr 
+ gsave  1977 924 20 1012 C 1630.89 1074.05 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (100) show NC gr 
+ gsave  1977 924 20 1012 C 1731.77 1039.31 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (Time) show NC gr  218 1105 m 739 Y s 242 1112 m -24 X s 242 1122 m -24 X s 242 1129 m -24 X s 242 1135 m -24 X s 242 1139 m -24 X s 242 1143 m -24 X s 242 1146 m
+ -24 X s 242 1149 m -24 X s 265 1152 m -47 X s 242 1169 m -24 X s 242 1179 m -24 X s 242 1186 m -24 X s 242 1192 m -24 X s 242 1197 m -24 X s 242 1200 m -24 X s 242 1204 m -24 X s 242 1207 m -24 X s 265 1209 m -47 X s 242 1227 m -24 X s 242 1237 m
+ -24 X s 242 1244 m -24 X s 242 1249 m -24 X s 242 1254 m -24 X s 242 1258 m -24 X s 242 1261 m -24 X s 242 1264 m -24 X s 265 1267 m -47 X s 242 1284 m -24 X s 242 1294 m -24 X s 242 1301 m -24 X s 242 1307 m -24 X s 242 1311 m -24 X s 242 1315 m
+ -24 X s 242 1319 m -24 X s 242 1322 m -24 X s 265 1324 m -47 X s 242 1341 m -24 X s 242 1352 m -24 X s 242 1359 m -24 X s 242 1364 m -24 X s 242 1369 m -24 X s 242 1373 m -24 X s 242 1376 m -24 X s 242 1379 m -24 X s 265 1382 m -47 X s 242 1399 m
+ -24 X s 242 1409 m -24 X s 242 1416 m -24 X s 242 1422 m -24 X s 242 1426 m -24 X s 242 1430 m -24 X s 242 1433 m -24 X s 242 1436 m -24 X s 265 1439 m -47 X s 242 1456 m -24 X s 242 1466 m -24 X s 242 1474 m -24 X s 242 1479 m -24 X s 242 1484 m
+ -24 X s 242 1488 m -24 X s 242 1491 m -24 X s 242 1494 m -24 X s 265 1496 m -47 X s 242 1514 m -24 X s 242 1524 m -24 X s 242 1531 m -24 X s 242 1537 m -24 X s 242 1541 m -24 X s 242 1545 m -24 X s 242 1548 m -24 X s 242 1551 m -24 X s 265 1554 m
+ -47 X s 242 1571 m -24 X s 242 1581 m -24 X s 242 1589 m -24 X s 242 1594 m -24 X s 242 1599 m -24 X s 242 1602 m -24 X s 242 1606 m -24 X s 242 1609 m -24 X s 265 1611 m -47 X s 242 1629 m -24 X s 242 1639 m -24 X s 242 1646 m -24 X s 242 1652 m
+ -24 X s 242 1656 m -24 X s 242 1660 m -24 X s 242 1663 m -24 X s 242 1666 m -24 X s 265 1669 m -47 X s 242 1686 m -24 X s 242 1696 m -24 X s 242 1703 m -24 X s 242 1709 m -24 X s 242 1714 m -24 X s 242 1717 m -24 X s 242 1721 m -24 X s 242 1724 m
+ -24 X s 265 1726 m -47 X s 242 1744 m -24 X s 242 1754 m -24 X s 242 1761 m -24 X s 242 1766 m -24 X s 242 1771 m -24 X s 242 1775 m -24 X s 242 1778 m -24 X s 242 1781 m -24 X s 265 1784 m -47 X s 242 1801 m -24 X s 242 1811 m -24 X s 242 1818 m
+ -24 X s 242 1824 m -24 X s 242 1828 m -24 X s 242 1832 m -24 X s 242 1836 m -24 X s 242 1838 m -24 X s 265 1841 m -47 X s
+ gsave  1977 924 20 1012 C 178.814 1152.21 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (15) show NC gr 
+ gsave  1977 924 20 1012 C 168.038 1152.21 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 134.307 1134.67 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 178.814 1206.27 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (14) show NC gr 
+ gsave  1977 924 20 1012 C 168.038 1206.27 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 134.307 1192.11 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 178.814 1267.09 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (13) show NC gr 
+ gsave  1977 924 20 1012 C 168.038 1267.09 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 134.307 1249.55 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 178.814 1321.15 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (12) show NC gr 
+ gsave  1977 924 20 1012 C 168.038 1321.15 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 134.307 1306.98 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 182.187 1378.59 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (11) show NC gr 
+ gsave  1977 924 20 1012 C 171.411 1378.59 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 137.68 1364.42 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 178.814 1439.4 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 168.038 1439.4 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 134.307 1421.86 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 188.933 1496.84 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (9) show NC gr 
+ gsave  1977 924 20 1012 C 178.157 1496.84 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 144.426 1479.3 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 188.933 1554.27 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (8) show NC gr 
+ gsave  1977 924 20 1012 C 178.157 1554.27 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 144.426 1536.73 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 188.933 1608.34 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (7) show NC gr 
+ gsave  1977 924 20 1012 C 178.157 1608.34 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 144.426 1594.17 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 188.933 1669.15 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (6) show NC gr 
+ gsave  1977 924 20 1012 C 178.157 1669.15 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 144.426 1651.61 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 188.933 1726.59 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (5) show NC gr 
+ gsave  1977 924 20 1012 C 178.157 1726.59 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 144.426 1709.05 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 188.933 1780.65 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (4) show NC gr 
+ gsave  1977 924 20 1012 C 178.157 1780.65 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 144.426 1766.48 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 188.933 1841.46 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (3) show NC gr 
+ gsave  1977 924 20 1012 C 178.157 1841.46 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 1012 C 144.426 1823.92 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 1012 C 94.6898 1684.97 t 90 r /Helvetica findfont 30.3411 sf 0 0 m (Delta Theta) show NC gr 
+ gsave  1977 924 20 1012 C 828.08 1888.99 t 0 r /Helvetica findfont 40.4547 sf 0 0 m (Delta Theta vs Time) show NC gr  218 1841 m 3 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1 -1 d 1 -2 d -2 Y 1 -1 d
+ 1 -2 d 1 -3 d -2 Y 1 -3 d 1 -3 d -3 Y 1 -4 d 1 -4 d 1 -6 d -6 Y 1 -10 d 1 -14 d -33 Y 1 14 d 1 23 d 1 12 d 7 Y 1 6 d 1 5 d 3 Y 1 3 d 1 3 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 Y 2 X 1 Y 6 X 1 -1 d 1 X 1 -1 d 1 X 1 -1 d 1 -1
+ d 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -1 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -2 d 1 -3 d -2 Y 1 -4 d 1 -3 d -4 Y 1 -5 d 1 -6 d 1 -7 d -11 Y 1 -18 d 1 -96 d 1 97 d 17 Y 1 9 d 1 7 d 5 Y 1 4 d 1 4 d 1 2 d 3 Y 1 2 d 1 2 d
+ 1 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 X 1 1 d 2 X 1 1 d 4 X 1 -1 d 1 X 1 -1 d 1 X 1 -1 d 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d -2 Y 1 -3 d
+ 1 -3 d 1 -4 d -4 Y 1 -5 d 1 -6 d -8 Y 1 -11 d 1 -21 d 1 -35 d 45 Y 1 14 d 1 9 d 7 Y 1 5 d 1 4 d 1 3 d 3 Y 1 2 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 X 1 Y 1 1 d 1 X 1 Y 3 X 1 1 d 1 X -1 Y 3 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 -1
+ d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -2 d 1 -3 d -3 Y 1 -3 d 1 -4 d -4 Y 1 -5 d 1 -7 d 1 -8 d -13 Y 1 -26 d 1 -7 d 30 Y 1 13 d 1 8 d 1 6 d 5 Y 1 3 d 1 4 d 1 2 d 3 Y 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d
+ 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 1 d 1 1 d 2 X 1 1 d 4 X 1 -1 d 2 X 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -4 d 1 -3 d 1 -5 d -5 Y 1 -7 d 1 -9
+ d -13 Y 1 -32 d 1 10 d 1 24 d 12 Y 1 7 d 1 6 d 5 Y 1 3 d 1 3 d 1 3 d 2 Y 1 2 d 1 2 d 2 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 X 1 Y 2 X 1 1 d 7 X 1 -1 d 2 X -1 Y 2 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d
+ 1 -2 d 1 -1 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d 1 -2 d -2 Y 1 -3 d 1 -3 d -3 Y 1 -4 d 1 -4 d 1 -5 d -6 Y 1 -9 d 1 -12 d -25 Y 1 -11 d 1 32 d 1 13 d 8 Y 1 6 d 1 5 d 1 4 d 3 Y 1 2 d 1 3 d 2 Y 1 2 d 1 1 d 1 1 d 2 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 Y 1
+ X 1 1 d 8 X -1 Y 2 X 1 -1 d 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d 1 -2 d -2 Y 1 -3 d 1 -2 d -3 Y 1 -4 d 1 -3 d 1 -5 d -5 Y 1 -7 d 1 -8 d -13 Y 1 -29
+ d 1 1 d 1 27 d 12 Y 1 8 d 1 6 d 5 Y 1 4 d 1 3 d 1 2 d 3 Y 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 X 1 1 d 2 X 1 1 d 1 -1 d 3 X 1 -1 d 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -1 d 1 -2
+ d -1 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -3 d 1 -4 d -4 Y 1 -5 d 1 -6 d 1 -8 d -11 Y 1 -19 d 1 -47 d 53 Y 1 15 d 1 10 d 1 6 d 5 Y 1 4 d 1 4 d 1 3 d 2 Y 1 2 d 1 2 d 2 Y 1 1 d 1 2 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 Y 2 X 1 1 d 4 X
+ 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -2 d -3 Y 1 -3 d 1 -3 d 1 -4 d -4 Y 1 -5 d 1 -6 d 1 -8 d -11 Y 1 -21 d 1 -33 d 43 Y 1 15 d 1 9 d 1 6 d 5 Y 1 4 d 1 3
+ d 3 Y 1 3 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 Y 1 X 1 1 d 2 X 1 1 d 6 X -1 Y 2 X 1 -1 d 1 X 1 -1 d 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1
+ -3 d -2 Y 1 -3 d 1 -3 d 1 -3 d -4 Y 1 -5 d 1 -5 d -7 Y 1 -9 d 1 -15 d 1 -41 d 28 Y 1 20 d 1 11 d 7 Y 1 6 d 1 4 d 1 4 d 3 Y 1 2 d 1 3 d 1 2 d 1 Y 1 2 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 1 d 2 X 1 Y 6 X 1 -1 d 2 X 1 -1 d 1 -1 d 1 X 1 -1 d 1
+ -1 d 1 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -1 d -2 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -3 d 1 -2 d 1 -3 d -3 Y 1 -3 d 1 -4 d -5 Y 1 -5 d 1 -7 d 1 -10 d -14 Y 1 -40 d 1 26 d 21 Y 1 11 d 1 7 d 1 6 d 4 Y 1 4 d
+ 1 3 d 2 Y 1 2 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 Y 1 1 d 1 X 1 1 d 1 Y 1 X 1 1 d 2 X 1 1 d 2 X 1 -1 d 2 X -1 Y 2 X 1 -1 d 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -1 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -1 d 1 -2 d -3 Y 1
+ -2 d 1 -3 d 1 -3 d -3 Y 1 -3 d 1 -4 d -5 Y 1 -6 d 1 -8 d 1 -11 d -20 Y 1 -46 d 1 53 d 15 Y 1 9 d 1 7 d 1 5 d 4 Y 1 3 d 1 3 d 1 2 d 3 Y 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 X 1 1 d 2 X 1 1 d 1 X 1 -1 d 2 X 1 -1 d 1 X 1 -1 d 1 -1
+ d 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d -2 Y 1 -1 d 1 -2 d 1 -3 d -2 Y 1 -3 d 1 -3 d -3 Y 1 -4 d 1 -4 d 1 -5 d -7 Y 1 -9 d 1 -13 d 1 -27 d 1 27 d 1 12 d 8 Y 1 6 d 1 5 d 1 3 d 3 Y 1 3 d 1 2 d 3 Y 1 1 d 1 2 d 1 1 d
+ 2 Y 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 1 d 1 Y 1 X 1 1 d 1 X 1 1 d 8 X 1 -1 d 1 X 1 -1 d 1 -1 d 1 X 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -3 d 1 -4 d -4 Y 1 -4 d 1 -6 d
+ 1 -8 d -11 Y 1 -18 d 1 -71 d 73 Y 1 17 d 1 9 d 1 7 d 5 Y 1 4 d 1 3 d 3 Y 1 3 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 X 1 Y 2 X 1 Y 7 X 1 -1 d 2 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d
+ 1 -1 d -1 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -3 d 1 -4 d 1 -5 d -5 Y 1 -7 d 1 -9 d -13 Y 1 -30 d 1 7 d 1 24 d 12 Y 1 8 d 1 6 d 4 Y 1 4 d 1 3 d 1 3 d 2 Y 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d 1 Y
+ 1 1 d 1 X 1 Y 1 X 1 1 d 1 X 1 1 d 5 X 1 -1 d 1 X 1 -1 d 1 X 1 -1 d 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -2 d -3 Y 1 -3 d 1 -3 d 1 -3 d -4 Y 1 -4 d 1
+ -6 d -6 Y 1 -9 d 1 -14 d 1 -29 d 5 Y 1 26 d 1 12 d 7 Y 1 6 d 1 5 d 1 4 d 3 Y 1 2 d 1 3 d 1 2 d 1 Y 1 2 d 1 1 d 1 Y 1 2 d 1 1 d 1 X 1 Y 1 1 d 1 X 1 Y 2 X 1 1 d 5 X -1 Y 2 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1
+ -2 d 1 -1 d -2 Y 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -3 d 1 -4 d -4 Y 1 -5 d 1 -5 d 1 -8 d -10 Y 1 -19 d 1 -79 d 1 81 d 16 Y 1 10 d 1 7 d 5 Y 1 4 d 1 3 d 1 3 d 3 Y 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 Y 2 X
+ 1 Y 8 X 1 -1 d 2 X -1 Y 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -3 d 1 -2 d -3 Y 1 -3 d 1 -3 d 1 -4 d -5 Y 1 -6 d 1 -7 d -11 Y 1 -17 d 1 -105 d 1 104 d 17 Y 1 9 d 1 7 d 6 Y 1 4
+ d 1 3 d 1 3 d 2 Y 1 3 d 1 2 d 1 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 Y 1 X 1 1 d 3 X 1 1 d 1 X 1 -1 d 3 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1
+ d -2 Y 1 -2 d 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d -3 Y 1 -4 d 1 -3 d 1 -5 d -6 Y 1 -7 d 1 -9 d -16 Y 1 -46 d 1 36 d 1 20 d 10 Y 1 8 d 1 5 d 1 4 d 4 Y 1 3 d 1 2 d 2 Y 1 2 d 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 1 d 1 1 d 1 X 1 1 d 6 X 1 -1 d 1 X 1
+ -1 d 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d -1 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d 1 -2 d -2 Y 1 -3 d 1 -2 d -3 Y 1 -4 d 1 -4 d 1 -4 d -6 Y 1 -6 d 1 -10 d -14 Y 1 -37 d 1 21 d 1 21 d
+ 12 Y 1 7 d 1 6 d 4 Y 1 4 d 1 3 d 1 2 d 3 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 X 1 Y 1 X 1 1 d 6 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -1 d 1 -2 d
+ -3 Y 1 -2 d 1 -2 d 1 -3 d -3 Y 1 -4 d 1 -4 d -5 Y 1 -6 d 1 -8 d 1 -10 d -19 Y 1 -66 d 1 69 d 16 Y 1 10 d 1 6 d 1 5 d 5 Y 1 3 d 1 3 d 1 2 d 3 Y 1 1 d 1 2 d 2 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 X 1 Y 3 X 1 1 d 2 X 1 -1 d 2 X 1 -1 d 1
+ -1 d 1 X 1 -1 d 1 -1 d 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -2 d -1 Y 1 -3 d 1 -2 d -3 Y 1 -2 d 1 -4 d 1 -3 d -5 Y 1 -5 d 1 -6 d 1 -8 d -12 Y 1 -23 d 1 -18 d 34 Y 1 14 d 1 9 d 1 6 d 5 Y 1 3 d 1 4 d 2 Y 1 3 d 1 2 d 1
+ 2 d 1 Y 1 2 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 X 1 Y 1 X 1 1 d 3 X 1 1 d 1 X 1 -1 d 3 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d -3 Y
+ 1 -2 d 1 -3 d 1 -3 d -4 Y 1 -4 d 1 -5 d -6 Y 1 -8 d 1 -11 d 1 -22 d -29 Y 1 41 d 1 14 d 9 Y 1 6 d 1 5 d 1 4 d 3 Y 1 3 d 1 3 d 1 2 d 1 Y 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 1 d 1 1 d 2 X 1 1 d 4 X 1 -1 d 2 X 1 -1 d 1 X 1 -1 d 1 X 1 -1 d 1 -1 d
+ 1 X -1 Y 1 -1 d 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d 1 -1 d -3 Y 1 -2 d 1 -2 d 1 -3 d -3 Y 1 -3 d 1 -4 d -5 Y 1 -5 d 1 -7 d 1 -9 d -14 Y 1 -33 d 1 13 d 24 Y 1 11 d 1 8 d 1 6 d 4 Y 1 4 d 1 3 d
+ 2 Y 1 3 d 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 X 1 1 d 6 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d -1 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -2 d -2 Y 1 -3 d 1 -3 d
+ 1 -3 d -3 Y 1 -4 d 1 -5 d -6 Y 1 -7 d 1 -11 d 1 -17 d -79 Y 1 76 d 1 18 d 10 Y 1 7 d 1 5 d 1 4 d 4 Y 1 3 d 1 2 d 1 2 d 2 Y 1 2 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 Y 1 X 1 1 d 1 X 1 Y 6 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1
+ -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -2 d 1 -2 d -2 Y 1 -3 d 1 -3 d -4 Y 1 -4 d 1 -5 d 1 -6 d -7 Y 1 -10 d 1 -17 d 1 -70 d 66 Y 1 18 d 1 10 d 7 Y 1 6 d 1 4 d 1 3 d 3 Y 1 3 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 1
+ d 1 Y 1 1 d 1 X 1 1 d 1 1 d 1 X 1 1 d 1 X 1 1 d 5 X 1 -1 d 2 X 1 -1 d 1 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d 1 -2 d -3 Y 1 -3 d 1 -3 d -4 Y 1 -4 d 1 -6 d 1 -6
+ d -9 Y 1 -13 d 1 -29 d 3 Y 1 26 d 1 12 d 1 8 d 6 Y 1 5 d 1 3 d 3 Y 1 3 d 1 2 d 1 2 d 2 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 Y 2 X 1 Y 8 X 1 -1 d 2 X -1 Y 2 X -1 Y 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -2 d 1
+ -1 d -1 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -2 d 1 -3 d -2 Y 1 -3 d 1 -3 d 1 -4 d -5 Y 1 -5 d 1 -7 d -9 Y 1 -14 d 1 -39 d 1 21 d 22 Y 1 12 d 1 7 d 6 Y 1 4 d 1 4 d 1 3 d 3 Y 1 2 d 1 2 d 2 Y s
+ gsave  1977 924 20 1012 C 828.08 1888.99 t 0 r /Helvetica findfont 40.4547 sf 0 0 m (Delta Theta vs Time) show NC gr  1 1 1 c 1977 924 20 29 bf 1581 739 218 122 bf black 1581 739 218 122 bl 218 122 m 1581 X s 218 144 m -22 Y s 290 133 m -11 Y s 362
+ 133 m -11 Y s 434 133 m -11 Y s 506 144 m -22 Y s 577 133 m -11 Y s 649 133 m -11 Y s 721 133 m -11 Y s 793 144 m -22 Y s 865 133 m -11 Y s 937 133 m -11 Y s 1009 133 m -11 Y s 1081 144 m -22 Y s 1153 133 m -11 Y s 1225 133 m -11 Y s 1297 133 m -11
+ Y s 1369 144 m -22 Y s 1440 133 m -11 Y s 1512 133 m -11 Y s 1584 133 m -11 Y s 1656 144 m -22 Y s 1728 133 m -11 Y s
+ gsave  1977 924 20 29 C 209.411 91.3693 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (0) show NC gr 
+ gsave  1977 924 20 29 C 488.647 91.3693 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (20) show NC gr 
+ gsave  1977 924 20 29 C 776.316 91.3693 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (40) show NC gr 
+ gsave  1977 924 20 29 C 1063.98 91.3693 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (60) show NC gr 
+ gsave  1977 924 20 29 C 1351.65 91.3693 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (80) show NC gr 
+ gsave  1977 924 20 29 C 1630.89 91.3693 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (100) show NC gr 
+ gsave  1977 924 20 29 C 1731.77 56.6317 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (Time) show NC gr  218 122 m 739 Y s 242 130 m -24 X s 242 140 m -24 X s 242 149 m -24 X s 242 156 m -24 X s 242 162 m -24 X s 242 167 m -24 X s 265 172 m -47 X s 242
+ 204 m -24 X s 242 223 m -24 X s 242 236 m -24 X s 242 246 m -24 X s 242 254 m -24 X s 242 262 m -24 X s 242 268 m -24 X s 242 273 m -24 X s 265 278 m -47 X s 242 310 m -24 X s 242 328 m -24 X s 242 342 m -24 X s 242 352 m -24 X s 242 360 m -24 X s
+ 242 367 m -24 X s 242 374 m -24 X s 242 379 m -24 X s 265 384 m -47 X s 242 416 m -24 X s 242 434 m -24 X s 242 447 m -24 X s 242 458 m -24 X s 242 466 m -24 X s 242 473 m -24 X s 242 479 m -24 X s 242 485 m -24 X s 265 490 m -47 X s 242 521 m -24 X
+ s 242 540 m -24 X s 242 553 m -24 X s 242 564 m -24 X s 242 572 m -24 X s 242 579 m -24 X s 242 585 m -24 X s 242 591 m -24 X s 265 595 m -47 X s 242 627 m -24 X s 242 646 m -24 X s 242 659 m -24 X s 242 669 m -24 X s 242 678 m -24 X s 242 685 m -24
+ X s 242 691 m -24 X s 242 696 m -24 X s 265 701 m -47 X s 242 733 m -24 X s 242 752 m -24 X s 242 765 m -24 X s 242 775 m -24 X s 242 784 m -24 X s 242 791 m -24 X s 242 797 m -24 X s 242 802 m -24 X s 265 807 m -47 X s 242 839 m -24 X s 242 858 m
+ -24 X s
+ gsave  1977 924 20 29 C 188.933 172.476 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (5) show NC gr 
+ gsave  1977 924 20 29 C 178.157 172.476 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 29 C 144.426 154.937 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 29 C 188.933 274.918 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (4) show NC gr 
+ gsave  1977 924 20 29 C 178.157 274.918 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 29 C 144.426 260.751 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 29 C 188.933 384.106 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (3) show NC gr 
+ gsave  1977 924 20 29 C 178.157 384.106 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 29 C 144.426 366.566 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 29 C 188.933 486.548 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (2) show NC gr 
+ gsave  1977 924 20 29 C 178.157 486.548 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 29 C 144.426 472.381 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 29 C 192.306 592.362 t 0 r /Helvetica findfont 20.2274 sf 0 0 m (1) show NC gr 
+ gsave  1977 924 20 29 C 181.53 592.362 t 0 r /Symbol findfont 20.2274 sf 0 0 m (-) show NC gr 
+ gsave  1977 924 20 29 C 147.799 578.196 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 29 C 188.933 686.034 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (1) show NC gr 
+ gsave  1977 924 20 29 C 168.695 793.536 t 0 r /Helvetica findfont 30.3411 sf 0 0 m (10) show NC gr 
+ gsave  1977 924 20 29 C 104.809 702.293 t 90 r /Helvetica findfont 30.3411 sf 0 0 m (Delta Theta) show NC gr 
+ gsave  1977 924 20 29 C 828.08 906.311 t 0 r /Helvetica findfont 40.4547 sf 0 0 m (Delta Theta vs Time) show NC gr  218 384 m 1 X -1 Y 2 X -1 Y 1 -1 d 1 X 1 -1 d -1 Y 1 -1 d 1 -1 d -2 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d 1 -3 d -2 Y 1 -3 d 1 -3
+ d -3 Y 1 -3 d 1 -4 d 1 -4 d -4 Y 1 -5 d 1 -5 d -7 Y 1 -6 d 1 -8 d 1 -10 d -12 Y 1 -16 d 1 -24 d -50 Y 1 -3 d 1 51 d 1 23 d 15 Y 1 10 d 1 9 d 7 Y 1 6 d 1 5 d 1 4 d 4 Y 1 3 d 1 3 d 1 3 d 2 Y 1 2 d 1 2 d 2 Y 1 2 d 1 1 d 1 1 d 2 Y 1 1 d 1 1 d 1 Y 1 1 d
+ 1 1 d 1 X 1 Y 1 1 d 1 1 d 1 1 d 1 X 1 1 d 1 Y 1 X 1 1 d 1 X 1 Y 1 X 1 1 d 1 1 d 1 X 1 1 d 1 1 d 1 X 1 Y 1 X 1 1 d 1 1 d 1 1 d 1 X 1 Y 1 1 d 1 X 1 1 d 1 1 d 1 X 1 Y 1 1 d 1 X 1 1 d 1 1 d 2 X 1 Y 2 X 1 Y 5 X 1 -1 d 1 X 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -2
+ d 1 -1 d -1 Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -3 d 1 -3 d -3 Y 1 -3 d 1 -3 d -3 Y 1 -4 d 1 -3 d 1 -4 d -5 Y 1 -4 d 1 -5 d -6 Y 1 -6 d 1 -6 d 1 -8 d -8 Y 1 -10 d 1 -13 d -16 Y 1 -26 d 1 -58 d 1 18 d 45 Y 1 21 d 1 15 d 1 11 d 8 Y
+ 1 7 d 1 7 d 5 Y 1 5 d 1 4 d 1 4 d 4 Y 1 3 d 1 4 d 3 Y 1 3 d 1 2 d 1 3 d 3 Y 1 2 d 1 2 d 3 Y 1 2 d 1 2 d 1 2 d 2 Y 1 2 d 1 2 d 2 Y 1 2 d 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 2 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 X 1 Y 1
+ X 1 1 d 6 X -1 Y 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -2 d 1 -1 d -1 Y 1 -2 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -3 d -2 Y 1 -3 d 1 -2 d 1 -3 d -4 Y 1 -3 d 1 -4 d -4 Y 1 -5 d 1 -5 d 1 -5 d -7 Y 1 -7 d 1 -9 d 1 -10 d -13 Y 1 -18 d 1 -30 d -96 Y 1 82 d 1
+ 35 d 1 19 d 13 Y 1 10 d 1 8 d 7 Y 1 5 d 1 5 d 1 4 d 4 Y 1 3 d 1 3 d 2 Y 1 3 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 1 d 1 1 d 1 X 1 1 d 4 X -1 Y 2 X 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d
+ -2 Y 1 -2 d 1 -2 d -2 Y 1 -3 d 1 -2 d 1 -3 d -3 Y 1 -3 d 1 -4 d -3 Y 1 -5 d 1 -4 d 1 -5 d -5 Y 1 -6 d 1 -7 d -8 Y 1 -10 d 1 -11 d 1 -15 d -22 Y 1 -42 d 1 -36 d 65 Y 1 25 d 1 16 d 1 11 d 9 Y 1 8 d 1 6 d 1 5 d 5 Y 1 4 d 1 4 d 4 Y 1 3 d 1 3 d 1 3 d 2 Y
+ 1 3 d 1 2 d 2 Y 1 3 d 1 2 d 1 2 d 2 Y 1 2 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 2 d 1 2 d 2 Y 1 1 d 1 2 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 1 2 d 2 Y 1 1 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 1 2 d 2 Y
+ 1 1 d 1 2 d 1 2 d 2 Y 1 1 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 2 Y 1 1 d 1 2 d 1 2 d 2 Y 1 1 d 1 2 d 2 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 1 d 2 Y
+ 1 1 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 2 X 1 Y 2 X -1 Y 2 X 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d -1 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -1 d 1 -2 d -2 Y 1 -1 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -1 d 1 -2 d -2
+ Y 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d 1 -1 d -2 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -2 d 1 -3 d -2 Y 1 -2 d 1 -3 d -3 Y 1 -3 d 1 -3 d 1 -3 d -4 Y 1 -3 d 1 -5 d -4 Y 1 -5 d 1 -6 d 1 -7 d -7 Y 1 -9 d 1 -11 d 1 -14 d -19 Y 1 -34 d 1 -125 d 129 Y 1 30 d 1 18 d 1
+ 12 d 9 Y 1 8 d 1 6 d 6 Y 1 4 d 1 4 d 1 4 d 3 Y 1 3 d 1 3 d 3 Y 1 2 d 1 2 d 1 2 d 2 Y 1 2 d 1 2 d 1 2 d 2 Y 1 2 d 1 1 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 1 d 1 2 d 1 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 Y 1 2 d 1 2 d
+ 1 2 d 1 Y 1 2 d 1 2 d 1 2 d 2 Y 1 1 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 1 2 d 2 Y 1 1 d
+ 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 1 d 1 2 d 1 Y 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 X 1 1 d 4 X -1 Y 1 X 1 -1 d -1 Y 1 X 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -1 Y 1 -2 d
+ 1 -1 d -2 Y 1 -2 d 1 -1 d 1 -2 d -2 Y 1 -2 d 1 -2 d -2 Y 1 -2 d 1 -2 d 1 -3 d -2 Y 1 -3 d 1 -2 d -3 Y 1 -3 d 1 -3 d 1 -3 d -3 Y 1 -4 d 1 -4 d 1 -4 d -5 Y 1 -5 d 1 -5 d -6 Y 1 -7 d 1 -9 d 1 -10 d -12 Y 1 -16 d 1 -26 d -58 Y 1 18 d 1 45 d 1 21 d 15 Y
+ 1 10 d 1 9 d 6 Y 1 6 d 1 5 d 1 4 d 4 Y 1 3 d 1 3 d 2 Y 1 2 d 1 2 d 1 2 d 2 Y 1 1 d 1 2 d 1 1 d 1 Y 1 2 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 X 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 2 d 1 1 d 1 1 d 2 Y 1 1 d 1 1 d 2 Y
+ 1 1 d 1 2 d 1 1 d 2 Y 1 1 d 1 2 d 2 Y 1 1 d 1 2 d 1 1 d 2 Y 1 2 d 1 1 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 2 d 1 1 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 2 d 1 1 d 2 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 1 d 2 Y 1 1 d 1 2 d 1 2 d 1 Y 1 2 d 1 1 d 1 Y
+ 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 X 1 Y 1 X 1 1 d 2 X 1 -1 d 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -2 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 -1 d 1 X 1 -1 d 3 X 1 1
+ d 1 X 1 Y 1 X 1 1 d 1 Y 1 X 1 1 d 1 1 d 1 Y 1 2 d 1 1 d 1 Y 1 1 d 1 2 d 1 1 d 1 Y 1 2 d 1 1 d 1 2 d 1 Y 1 2 d 1 1 d 2 Y 1 2 d 1 1 d 1 2 d 2 Y 1 1 d 1 2 d 2 Y 1 1 d 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 2 Y 1 1 d 1 2 d 1 2 d 1 Y 1 2 d 1 2 d 1 1 d 2 Y 1 2 d 1 1
+ d 2 Y 1 1 d 1 1 d 1 2 d 1 Y 1 1 d 1 1 d 2 Y 1 1 d 1 X 1 1 d 1 Y 1 1 d 1 X 1 Y 5 X -1 Y 1 X 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -2 d -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d 1 X 1
+ -1 d 1 -1 d 4 X 1 Y 2 X 1 1 d 1 1 d 1 1 d 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 1 d 1 Y 1 X 1 1 d 1 1 d 5 X 1 -1 d 1 X -1 Y 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1
+ -2 d -1 Y 1 -2 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -1 d 1 -2 d -1 Y 1 -2 d 1 -1 d -1 Y 1 -2 d 1 -1 d 1 -1 d -1 Y 1 -1 d 1 -1 d 1 -1 d 1 -1 d 6 X 1 Y 1 1 d 1 X 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 2 Y 1 1 d 1 1 d 2 Y 1 1 d 1 1 d 1 2 d 1 Y 1 2 d 1 1
+ d 2 Y 1 1 d 1 2 d 1 1 d 2 Y 1 1 d 1 2 d 1 Y 1 2 d 1 1 d 1 2 d 1 Y 1 2 d 1 1 d 1 2 d 1 Y 1 1 d 1 2 d 1 Y 1 2 d 1 1 d 1 2 d 1 Y 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 2 d 1 Y 1 2 d 1 1 d 2 Y 1 1 d 1 2 d 1 1 d 2 Y 1 1 d 1 2 d 1 Y 1 2 d 1 1 d 1 2 d 1 Y 1 2 d 1 1
+ d 1 2 d 1 Y 1 2 d 1 1 d 2 Y 1 1 d 1 2 d 1 1 d 2 Y 1 1 d 1 2 d 1 Y 1 1 d 1 2 d 1 1 d 2 Y 1 1 d 1 1 d 1 Y 1 2 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 Y 1 1 d 1 1 d 1 1 d 1 1 d 1 1 d 1 1 d 1 1 d 1 X 1 Y 1 X 1 1 d 1 Y 2 X 1 1 d 1 1 d 1 X 1
+ 1 d 2 X 1 Y 3 X 1 Y 12 X 1 -1 d 4 X 1 -1 d 3 X 1 -1 d 5 X 1 -1 d 11 X 1 1 d 4 X 1 1 d 3 X 1 1 d 2 X 1 1 d 1 X 1 1 d 2 X 1 1 d 1 X 1 1 d 2 X 1 Y 2 X 1 1 d 1 1 d 1 X 1 1 d 2 X 1 Y 1 X 1 1 d 1 X 1 1 d 1 X 1 Y 2 X 1 Y 1 X 1 1 d 1 X 1 1 d 1 X 1 1 d 1 X 1
+ 1 d 1 1 d 1 X 1 1 d 1 X 1 1 d 1 1 d 2 X 1 Y 2 X 1 Y 1 X 1 1 d 2 X 1 1 d 1 X 1 1 d 3 X 1 1 d 2 X 1 1 d 3 X 1 1 d 4 X 1 1 d 4 X 1 1 d 5 X 1 1 d 6 X 1 1 d 11 X -1 Y 5 X 1 -1 d 3 X 1 -1 d 2 X -1 Y 3 X -1 Y 3 X 1 -1 d 4 X -1 Y 5 X -1 Y 8 X 1 -1 d 44 X 1
+ Y 4 X 1 -1 d 111 X 1 1 d 18 X 1 1 d 9 X 1 1 d 6 X 1 1 d 4 X 1 1 d 4 X 1 Y 2 X 1 1 d 3 X 1 1 d 2 X 1 1 d 2 X 1 1 d 1 X 1 1 d 2 X 1 1 d 2 X 1 Y 2 X 1 1 d 2 X 1 Y 3 X 1 1 d 4 X 1 Y 4 X 1 1 d 5 X 1 1 d 7 X 1 1 d 7 X 1 Y 6 X 1 1 d 4 X 1 1 d 3 X 1 1 d 4 X
+ 1 Y 4 X 1 1 d 3 X 1 1 d 4 X 1 Y 4 X 1 1 d 3 X 1 Y 4 X 1 1 d 4 X 1 1 d 5 X 1 Y 8 X 1 Y 10 X 1 Y 8 X 1 Y 7 X 1 Y 7 X 1 1 d 26 X -1 Y 6 X 1 -1 d 6 X 1 -1 d 16 X s
+ gsave  1977 924 20 29 C 828.08 906.311 t 0 r /Helvetica findfont 40.4547 sf 0 0 m (Delta Theta vs Time) show NC gr  gr showpage
+ gr 
+%%Trailer
+%%Pages:  1
+ gr  gr  gr 
+%%EOF

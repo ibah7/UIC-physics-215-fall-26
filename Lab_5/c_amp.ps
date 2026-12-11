@@ -1,0 +1,122 @@
+%!PS-Adobe-2.0
+%%Title: c_amp.ps: Fourier Coefficients
+%%Creator: ROOT Version 6.40.02
+%%CreationDate: Wed Oct 28 00:06:49 2026
+%%Orientation: Landscape
+%%DocumentNeededResources: ProcSet (FontSetInit)
+%%EndComments
+%%BeginProlog
+/s {stroke} def /l {lineto} def /m {moveto} def /t {translate} def
+/r {rotate} def /rl {roll}  def /R {repeat} def
+/d {rlineto} def /rm {rmoveto} def /gr {grestore} def /f {eofill} def
+/c {setrgbcolor} def /black {0 setgray} def /sd {setdash} def
+/cl {closepath} def /sf {scalefont setfont} def /lw {setlinewidth} def
+/box {m dup 0 exch d exch 0 d 0 exch neg d cl} def
+/NC{systemdict begin initclip end}def/C{NC box clip newpath}def
+/bl {box s} def /bf {gsave box gsave f grestore 1 lw [] 0 sd s grestore} def /Y { 0 exch d} def /X { 0 d} def 
+/K {{pop pop 0 moveto} exch kshow} bind def
+/ita {/ang 15 def gsave [1 0 ang dup sin exch cos div 1 0 0] concat} def 
+/mp {newpath /y exch def /x exch def} def
+/side {[w .77 mul w .23 mul] .385 w mul sd w 0 l currentpoint t -144 r} def
+/mr {mp x y w2 0 360 arc} def /m24 {mr s} def /m20 {mr f} def
+/mb {mp x y w2 add m w2 neg 0 d 0 w neg d w 0 d 0 w d cl} def
+/mt {mp x y w2 add m w2 neg w neg d w 0 d cl} def
+/w4 {w 4 div} def
+/w6 {w 6 div} def
+/w8 {w 8 div} def
+/m21 {mb f} def /m25 {mb s} def /m22 {mt f} def /m26{mt s} def
+/m23 {mp x y w2 sub m w2 w d w neg 0 d cl f} def
+/m27 {mp x y w2 add m w3 neg w2 neg d w3 w2 neg d w3 w2 d cl s} def
+/m28 {mp x w2 sub y w2 sub w3 add m w3 0 d  0 w3 neg d w3 0 d 0 w3 d w3 0 d  0 w3 d w3 neg 0 d 0 w3 d w3 neg 0 d 0 w3 neg d w3 neg 0 d cl s } def
+/m29 {mp gsave x w2 sub y w2 add w3 sub m currentpoint t 4 {side} repeat cl fill gr} def
+/m30 {mp gsave x w2 sub y w2 add w3 sub m currentpoint t 4 {side} repeat cl s gr} def
+/m31 {mp x y w2 sub m 0 w d x w2 sub y m w 0 d x w2 .707 mul sub y w2 .707 mul add m w 1.44 div w 1.44 div neg d x w2 .707 mul sub y w2 .707 mul sub m w 1.44 div w 1.44 div d s} def
+/m32 {mp x y w2 sub m w2 w d w neg 0 d cl s} def
+/m33 {mp x y w2 add m w3 neg w2 neg d w3 w2 neg d w3 w2 d cl f} def
+/m34 {mp x w2 sub y w2 sub w3 add m w3 0 d  0 w3 neg d w3 0 d 0 w3 d w3 0 d  0 w3 d w3 neg 0 d 0 w3 d w3 neg 0 d 0 w3 neg d w3 neg 0 d cl f } def
+/m35 {mp x y w2 add m w2 neg w2 neg d w2 w2 neg d w2 w2 d w2 neg w2 d x y w2 sub m 0 w d x w2 sub y m w 0 d s} def
+/m36 {mb x w2 sub y w2 add m w w neg d x w2 sub y w2 sub m w w d s} def
+/m37 {mp x y m w4 neg w2 d w4 neg w2 neg d w2 0 d  w4 neg w2 neg d w2 0 d w4 neg w2 d w2 0 d w4 neg w2 d w4 neg w2 neg d cl s} def
+/m38 {mp x w4 sub y w2 add m w4 neg w4 neg d 0 w2 neg d w4 w4 neg d w2 0 d w4 w4 d 0 w2 d w4 neg w4 d w2 neg 0 d x y w2 sub m 0 w d x w2 sub y m w 0 d cl s} def
+/m39 {mp x y m w4 neg w2 d w4 neg w2 neg d w2 0 d  w4 neg w2 neg d w2 0 d w4 neg w2 d w2 0 d w4 neg w2 d w4 neg w2 neg d cl f} def
+/m40 {mp x y m w4 w2 d w4 w4 neg d w2 neg w4 neg d w2 w4 neg d w4 neg w4 neg d w4 neg w2 d w4 neg w2 neg d w4 neg w4 d w2 w4 d w2 neg w4 d w4 w4 d w4 w2 neg d cl s} def
+/m41 {mp x y m w4 w2 d w4 w4 neg d w2 neg w4 neg d w2 w4 neg d w4 neg w4 neg d w4 neg w2 d w4 neg w2 neg d w4 neg w4 d w2 w4 d w2 neg w4 d w4 w4 d w4 w2 neg d cl f} def
+/m42 {mp x y w2 add m w8 neg w2 -3 4 div mul d w2 -3 4 div mul w8 neg d w2 3 4 div mul w8 neg d w8 w2 -3 4 div mul d w8 w2 3 4 div mul d w2 3 4 div mul w8 d w2 -3 4 div mul w8 d w8 neg w2 3 4 div mul d cl s} def
+/m43 {mp x y w2 add m w8 neg w2 -3 4 div mul d w2 -3 4 div mul w8 neg d w2 3 4 div mul w8 neg d w8 w2 -3 4 div mul d w8 w2 3 4 div mul d w2 3 4 div mul w8 d w2 -3 4 div mul w8 d w8 neg w2 3 4 div mul d cl f} def
+/m44 {mp x y m w6 neg w2 d w2 2 3 div mul 0 d w6 neg w2 neg d w2 w6 d 0 w2 -2 3 div mul d w2 neg w6 d w6 w2 neg d w2 -2 3 div mul 0 d w6 w2 d w2 neg w6 neg d 0 w2 2 3 div mul d w2 w6 neg d cl s} def
+/m45 {mp x y m w6 neg w2 d w2 2 3 div mul 0 d w6 neg w2 neg d w2 w6 d 0 w2 -2 3 div mul d w2 neg w6 d w6 w2 neg d w2 -2 3 div mul 0 d w6 w2 d w2 neg w6 neg d 0 w2 2 3 div mul d w2 w6 neg d cl f} def
+/m46 {mp x y w4 add m w4 neg w4 d w4 neg w4 neg d  w4 w4 neg d w4 neg w4 neg d w4 w4 neg d w4 w4 d w4 w4 neg d w4 w4 d w4 neg w4 d w4 w4 d w4 neg w4 d w4 neg w4 neg d cl s} def
+/m47 {mp x y w4 add m w4 neg w4 d w4 neg w4 neg d w4 w4 neg d w4 neg w4 neg d  w4 w4 neg d w4 w4 d w4 w4 neg d w4 w4 d w4 neg w4 d w4 w4 d w4 neg w4 d w4 neg w4 neg d cl f} def
+/m48 {mp x y w4 add m w4 neg w4 d w4 neg w4 neg d w4 w4 neg d  w4 neg w4 neg d w4 w4 neg d w4 w4 d w4 w4 neg d w4 w4 d w4 neg w4 d w4 w4 d w4 neg w4 d w4 neg w4 neg d  w4 w4 neg d w4 neg w4 neg d w4 neg w4 d w4 w4 d cl f} def
+/m49 {mp x w2 sub w3 add y w2 sub w3 add m  0 w3 neg d w3 0 d 0 w3 d w3 0 d 0 w3 d w3 neg 0 d 0 w3 d w3 neg 0 d 0 w3 neg d w3 neg 0 d 0 w3 neg d w3 0 d 0 w3 d w3 0 d 0 w3 neg d w3 neg 0 d cl f } def
+/m2 {mp x y w2 sub m 0 w d x w2 sub y m w 0 d s} def
+/m5 {mp x w2 .707 mul sub y w2 .707 mul sub m w 1.44 div w 1.44 div d x w2 .707 mul sub y w2 .707 mul add m w 1.44 div w 1.44 div neg d s} def
+%%IncludeResource: ProcSet (FontSetInit)
+%%IncludeResource: font Times-Roman
+%%IncludeResource: font Times-Italic
+%%IncludeResource: font Times-Bold
+%%IncludeResource: font Times-BoldItalic
+%%IncludeResource: font Helvetica
+%%IncludeResource: font Helvetica-Oblique
+%%IncludeResource: font Helvetica-Bold
+%%IncludeResource: font Helvetica-BoldOblique
+%%IncludeResource: font Courier
+%%IncludeResource: font Courier-Oblique
+%%IncludeResource: font Courier-Bold
+%%IncludeResource: font Courier-BoldOblique
+%%IncludeResource: font Symbol
+%%IncludeResource: font ZapfDingbats
+/reEncode {exch findfont dup length dict begin {1 index /FID eq  {pop pop} {def} ifelse } forall /Encoding exch def currentdict end dup /FontName get exch definefont pop } def [/Times-Bold /Times-Italic /Times-BoldItalic /Helvetica /Helvetica-Oblique
+ /Helvetica-Bold /Helvetica-BoldOblique /Courier /Courier-Oblique /Courier-Bold /Courier-BoldOblique /Times-Roman /AvantGarde-Book /AvantGarde-BookOblique /AvantGarde-Demi /AvantGarde-DemiOblique /Bookman-Demi /Bookman-DemiItalic /Bookman-Light
+ /Bookman-LightItalic /Helvetica-Narrow /Helvetica-Narrow-Bold /Helvetica-Narrow-BoldOblique /Helvetica-Narrow-Oblique /NewCenturySchlbk-Roman /NewCenturySchlbk-Bold /NewCenturySchlbk-BoldItalic /NewCenturySchlbk-Italic /Palatino-Bold
+ /Palatino-BoldItalic /Palatino-Italic /Palatino-Roman ] {ISOLatin1Encoding reEncode } forall/Zone {/iy exch def /ix exch def  ix 1 sub  3144 mul  1 iy sub  2224 mul t} def
+%%EndProlog
+%%BeginSetup
+%%EndSetup
+newpath  gsave  90 r 0 -594 t  28 20 t .25 .25 scale  gsave 
+%%Page: 1 1
+ gsave  gsave 
+ 1 1 Zone
+ gsave  0 0 t 1 1 1 c 2948 1412 0 0 bf 1416 1384 29 14 bf 1132 1107 171 153 bf black 1132 1107 171 153 bl 3 lw 171 153 m 1132 X s 171 186 m -33 Y s 205 169 m -16 Y s 240 169 m -16 Y s 274 169 m -16 Y s 309 169 m -16 Y s 343 186 m -33 Y s 377 169 m
+ -16 Y s 412 169 m -16 Y s 446 169 m -16 Y s 481 169 m -16 Y s 515 186 m -33 Y s 549 169 m -16 Y s 584 169 m -16 Y s 618 169 m -16 Y s 653 169 m -16 Y s 687 186 m -33 Y s 722 169 m -16 Y s 756 169 m -16 Y s 790 169 m -16 Y s 825 169 m -16 Y s 859 186
+ m -33 Y s 894 169 m -16 Y s 928 169 m -16 Y s 962 169 m -16 Y s 997 169 m -16 Y s 1031 186 m -33 Y s 1066 169 m -16 Y s 1100 169 m -16 Y s 1134 169 m -16 Y s 1169 169 m -16 Y s 1203 186 m -33 Y s 1238 169 m -16 Y s 1272 169 m -16 Y s
+ gsave  1416 1384 29 14 C 158.682 106.869 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (0) show NC gr 
+ gsave  1416 1384 29 14 C 330.725 106.869 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (5) show NC gr 
+ gsave  1416 1384 29 14 C 490.464 106.869 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (10) show NC gr 
+ gsave  1416 1384 29 14 C 662.507 106.869 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (15) show NC gr 
+ gsave  1416 1384 29 14 C 834.551 106.869 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (20) show NC gr 
+ gsave  1416 1384 29 14 C 1006.59 106.869 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (25) show NC gr 
+ gsave  1416 1384 29 14 C 1178.64 106.869 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (30) show NC gr 
+ gsave  1416 1384 29 14 C 1044.65 60.267 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (Frequency \(j\)) show NC gr  171 153 m 1107 Y s 205 250 m -34 X s 188 281 m -17 X s 188 312 m -17 X s 188 343 m -17 X s 205 374 m -34 X s 188 405 m -17 X s 188 436 m
+ -17 X s 188 466 m -17 X s 205 497 m -34 X s 188 528 m -17 X s 188 559 m -17 X s 188 590 m -17 X s 205 621 m -34 X s 188 652 m -17 X s 188 682 m -17 X s 188 713 m -17 X s 205 744 m -34 X s 188 775 m -17 X s 188 806 m -17 X s 188 837 m -17 X s 205 868
+ m -34 X s 188 898 m -17 X s 188 929 m -17 X s 188 960 m -17 X s 205 991 m -34 X s 188 1022 m -17 X s 188 1053 m -17 X s 188 1084 m -17 X s 205 1114 m -34 X s 188 1145 m -17 X s 188 1176 m -17 X s 188 1207 m -17 X s 205 1238 m -34 X s 188 220 m -17 X
+ s 188 189 m -17 X s 188 158 m -17 X s
+ gsave  1416 1384 29 14 C 102.391 233.208 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (0.2) show NC gr 
+ gsave  1416 1384 29 14 C 78.1664 233.208 t 0 r /Symbol findfont 44.2565 sf 0 0 m (-) show NC gr 
+ gsave  1416 1384 29 14 C 139.303 356.636 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (0) show NC gr 
+ gsave  1416 1384 29 14 C 102.391 480.064 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (0.2) show NC gr 
+ gsave  1416 1384 29 14 C 102.391 603.491 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (0.4) show NC gr 
+ gsave  1416 1384 29 14 C 102.391 726.919 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (0.6) show NC gr 
+ gsave  1416 1384 29 14 C 102.391 850.347 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (0.8) show NC gr 
+ gsave  1416 1384 29 14 C 146.685 972.544 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (1) show NC gr 
+ gsave  1416 1384 29 14 C 102.391 1095.97 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (1.2) show NC gr 
+ gsave  1416 1384 29 14 C 102.391 1219.4 t 0 r /Helvetica findfont 44.2565 sf 0 0 m (1.4) show NC gr 
+ gsave  1416 1384 29 14 C 56.2479 1050.78 t 90 r /Helvetica findfont 44.2565 sf 0 0 m (Coefficient) show NC gr 
+ gsave  1416 1384 29 14 C 471.242 1328.78 t 0 r /Helvetica findfont 61.4674 sf 0 0 m (Fourier Coefficients) show NC gr  1 0 0 c 205 1065 m 35 103 d 34 -863 d 35 28 d 34 97 d 34 -127 d 35 344 d 34 -219 d 35 -64 d 34 -119 d 34 461 d 35 -295 d 34 -11 d
+ 35 48 d 34 -74 d 35 -10 d 34 -21 d 34 48 d 35 -51 d 34 132 d 35 -55 d 34 -7 d 34 -36 d 35 37 d 34 -41 d 35 -14 d 34 32 d 34 -47 d 35 46 d 34 -16 d s /w 20 def /w2 {w 2 div} def /w3 {w 3 div} def 205 1065 240 1168 274 305 309 333 343 430 377 303 412
+ 647 446 428 481 364 515 245 549 706 584 411 618 400 653 448 687 374 722 364 756 343 790 391 825 340 859 472 894 417 928 410 962 374 997 411 1031 370 1066 356 1100 388 1134 341 1169 387 1203 371 30 { m20} R 0 0 1 c 219 153 m 21 494 d s 240 647 m 34
+ 272 d 30 341 d s 325 1260 m 18 -56 d s 343 1204 m 34 -156 d 35 -435 d 34 -24 d 35 126 d 28 545 d s 517 1260 m 21 -1107 d s 573 153 m 11 282 d s 584 435 m 34 21 d 35 -111 d 34 1 d 35 -1 d 34 85 d 34 17 d 35 -64 d 34 -59 d 35 99 d 34 59 d 34 -117 d 35
+ 51 d 34 -27 d 35 5 d 34 1 d 34 -15 d 35 20 d 34 X s 240 647 274 919 2 { m20} R 343 1204 377 1048 412 613 446 589 481 715 5 { m20} R 584 435 618 456 653 345 687 346 722 345 756 430 790 447 825 383 859 324 894 423 928 482 962 365 997 416 1031 389 1066
+ 394 1100 395 1134 380 1169 400 1203 400 19 { m20} R 1 1 1 c 255 180 1020 1052 bf black 255 180 1020 1052 bl
+ gsave  1416 1384 29 14 C 1115.69 1167.03 t 0 r /Helvetica findfont 41.7978 sf 0 0 m ( \(cosine\)) show NC gr 
+ gsave  1416 1384 29 14 C 1108.3 1152.76 t 0 r /Helvetica findfont 27.0457 sf 0 0 m (j) show NC gr 
+ gsave  1416 1384 29 14 C 1083.7 1167.03 t 0 r /Helvetica findfont 41.7978 sf 0 0 m (a) show NC gr  1 0 0 c 1052 1187 m20 black
+ gsave  1416 1384 29 14 C 1113.23 1077.05 t 0 r /Helvetica findfont 41.7978 sf 0 0 m ( \(sine\)) show NC gr 
+ gsave  1416 1384 29 14 C 1105.84 1062.78 t 0 r /Helvetica findfont 27.0457 sf 0 0 m (j) show NC gr 
+ gsave  1416 1384 29 14 C 1083.7 1077.05 t 0 r /Helvetica findfont 41.7978 sf 0 0 m (b) show NC gr  0 0 1 c 1052 1097 m20 black
+ gsave  1416 1384 29 14 C 471.242 1328.78 t 0 r /Helvetica findfont 61.4674 sf 0 0 m (Fourier Coefficients) show NC gr  1 1 1 c 1416 1384 1503 14 bf gr showpage
+ gr 
+%%Trailer
+%%Pages:  1
+ gr  gr  gr 
+%%EOF
